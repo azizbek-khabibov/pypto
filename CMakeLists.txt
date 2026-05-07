@@ -65,6 +65,8 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|GNU")
     add_compile_options(-fdebug-prefix-map=${CMAKE_SOURCE_DIR}=.)
 endif()
 
+set(CMAKE_PREFIX_PATH "/home/user/myenv/lib/python3.12/site-packages/nanobind" ${CMAKE_PREFIX_PATH})
+
 # Find Python and nanobind
 find_package(Python COMPONENTS Interpreter Development REQUIRED)
 find_package(nanobind CONFIG REQUIRED)
